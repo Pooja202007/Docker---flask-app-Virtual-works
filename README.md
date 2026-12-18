@@ -45,10 +45,12 @@ Settings come from environment variables (`.env`, see `.env.example`):
 
 ## Screenshot
 
-![Running app](screenshots/app.jpeg)
+![Running app](app.jpeg)
 
 ## docker ps output
 
 ```
-PASTE docker ps OUTPUT HERE
+CONTAINER ID   IMAGE                COMMAND                  CREATED          STATUS                    PORTS                                         NAMES
+cdf5b81fef49   myapp-web            "gunicorn --bind 0.0…"   19 minutes ago   Up 19 minutes             0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp   myapp-web
+cb78ebcf77be   postgres:16-alpine   "docker-entrypoint.s…"   19 minutes ago   Up 19 minutes (healthy)   5432/tcp                                      myapp-db
 ```
